@@ -6,7 +6,7 @@ _A lightweight Xubuntu-powered development and self-hosting server._
 
 **Automatically updated every 2 hours**
 
-_Last updated: **04 Dec 2026 • 07:54 AM IST**_
+_Last updated: **04 Dec 2026 • 09:54 AM IST**_
 
 </div>
 
@@ -16,7 +16,7 @@ _Last updated: **04 Dec 2026 • 07:54 AM IST**_
 
 | Resource | Usage |
 |----------|-------|
-| **CPU** | [░░░░░░░░░░] 0% |
+| **CPU** | [█░░░░░░░░░] 17% |
 | **RAM** | [█░░░░░░░░░] 11% |
 | **SSD (/)** | [██░░░░░░░░] 28% |
 | **DATA Drive** | [░░░░░░░░░░] 4% |
@@ -27,11 +27,11 @@ _Last updated: **04 Dec 2026 • 07:54 AM IST**_
 
 | Metric | Value |
 |--------|------|
-| 🧠 CPU Usage | **0%** |
+| 🧠 CPU Usage | **17%** |
 | 🌡️ CPU Temperature | **20°C** |
 | 💾 RAM Usage | **3.6Gi / 31.2Gi (11%)** |
-| ⏱️ Uptime | **2 weeks, 3 days, 16 hours, 37 minutes** |
-| ⚙️ Load Average | **0.08, 0.07, 0.05** |
+| ⏱️ Uptime | **2 weeks, 3 days, 18 hours, 37 minutes** |
+| ⚙️ Load Average | **0.45, 0.21, 0.12** |
 
 ---
 
@@ -39,7 +39,7 @@ _Last updated: **04 Dec 2026 • 07:54 AM IST**_
 
 | Mount Point | Usage |
 |-------------|------|
-| **SSD — /** | **61G / 233G (28%)** |
+| **SSD — /** | **62G / 233G (28%)** |
 | **DATA — /srv/data** | **15G / 407G (4%)** |
 
 ---
