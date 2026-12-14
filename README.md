@@ -6,7 +6,7 @@ _A lightweight Xubuntu-powered development and self-hosting server._
 
 **Automatically updated every 2 hours**
 
-_Last updated: **15 Dec 2026 • 02:16 AM IST**_
+_Last updated: **15 Dec 2026 • 04:16 AM IST**_
 
 </div>
 
@@ -16,7 +16,7 @@ _Last updated: **15 Dec 2026 • 02:16 AM IST**_
 
 | Resource | Usage |
 |----------|-------|
-| **CPU** | [█░░░░░░░░░] 13% |
+| **CPU** | [█░░░░░░░░░] 11% |
 | **RAM** | [█░░░░░░░░░] 14% |
 | **SSD (/)** | [██░░░░░░░░] 29% |
 | **DATA Drive** | [░░░░░░░░░░] 4% |
@@ -27,11 +27,11 @@ _Last updated: **15 Dec 2026 • 02:16 AM IST**_
 
 | Metric | Value |
 |--------|------|
-| 🧠 CPU Usage | **13%** |
+| 🧠 CPU Usage | **11%** |
 | 🌡️ CPU Temperature | **20°C** |
-| 💾 RAM Usage | **4.4Gi / 31.2Gi (14%)** |
-| ⏱️ Uptime | **4 weeks, 11 hours, 0 minutes** |
-| ⚙️ Load Average | **0.35, 0.11, 0.05** |
+| 💾 RAM Usage | **4.3Gi / 31.2Gi (14%)** |
+| ⏱️ Uptime | **4 weeks, 13 hours, 0 minutes** |
+| ⚙️ Load Average | **0.15, 0.11, 0.11** |
 
 ---
 
