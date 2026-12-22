@@ -6,7 +6,7 @@ _A lightweight Xubuntu-powered development and self-hosting server._
 
 **Automatically updated every 2 hours**
 
-_Last updated: **15 Dec 2026 • 10:17 PM IST**_
+_Last updated: **23 Dec 2026 • 05:13 AM IST**_
 
 </div>
 
@@ -16,8 +16,8 @@ _Last updated: **15 Dec 2026 • 10:17 PM IST**_
 
 | Resource | Usage |
 |----------|-------|
-| **CPU** | [█░░░░░░░░░] 10% |
-| **RAM** | [█░░░░░░░░░] 14% |
+| **CPU** | [░░░░░░░░░░] 0% |
+| **RAM** | [█░░░░░░░░░] 10% |
 | **SSD (/)** | [██░░░░░░░░] 29% |
 | **DATA Drive** | [░░░░░░░░░░] 4% |
 
@@ -27,11 +27,11 @@ _Last updated: **15 Dec 2026 • 10:17 PM IST**_
 
 | Metric | Value |
 |--------|------|
-| 🧠 CPU Usage | **10%** |
+| 🧠 CPU Usage | **0%** |
 | 🌡️ CPU Temperature | **20°C** |
-| 💾 RAM Usage | **4.3Gi / 31.2Gi (14%)** |
-| ⏱️ Uptime | **4 weeks, 1 day, 7 hours, 0 minutes** |
-| ⚙️ Load Average | **0.08, 0.13, 0.15** |
+| 💾 RAM Usage | **3.2Gi / 31.2Gi (10%)** |
+| ⏱️ Uptime | **5 minutes** |
+| ⚙️ Load Average | **0.16, 0.44, 0.25** |
 
 ---
 
@@ -49,7 +49,7 @@ _Last updated: **15 Dec 2026 • 10:17 PM IST**_
 | Component | Status |
 |-----------|--------|
 | Operating System | **Ubuntu 26.04.1 LTS** |
-| Kernel | **7.0.0-43-generic** |
+| Kernel | **7.0.0-48-generic** |
 | Docker Engine | **🟢 Online** |
 | Update Interval | **Every 2 Hours** |
 
