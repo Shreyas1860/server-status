@@ -6,7 +6,7 @@ _A lightweight Xubuntu-powered development and self-hosting server._
 
 **Automatically updated every 2 hours**
 
-_Last updated: **23 Dec 2026 • 05:13 AM IST**_
+_Last updated: **23 Dec 2026 • 07:13 AM IST**_
 
 </div>
 
@@ -17,7 +17,7 @@ _Last updated: **23 Dec 2026 • 05:13 AM IST**_
 | Resource | Usage |
 |----------|-------|
 | **CPU** | [░░░░░░░░░░] 0% |
-| **RAM** | [█░░░░░░░░░] 10% |
+| **RAM** | [█░░░░░░░░░] 11% |
 | **SSD (/)** | [██░░░░░░░░] 29% |
 | **DATA Drive** | [░░░░░░░░░░] 4% |
 
@@ -29,9 +29,9 @@ _Last updated: **23 Dec 2026 • 05:13 AM IST**_
 |--------|------|
 | 🧠 CPU Usage | **0%** |
 | 🌡️ CPU Temperature | **20°C** |
-| 💾 RAM Usage | **3.2Gi / 31.2Gi (10%)** |
-| ⏱️ Uptime | **5 minutes** |
-| ⚙️ Load Average | **0.16, 0.44, 0.25** |
+| 💾 RAM Usage | **3.4Gi / 31.2Gi (11%)** |
+| ⏱️ Uptime | **2 hours, 5 minutes** |
+| ⚙️ Load Average | **0.21, 0.15, 0.10** |
 
 ---
 
@@ -39,7 +39,7 @@ _Last updated: **23 Dec 2026 • 05:13 AM IST**_
 
 | Mount Point | Usage |
 |-------------|------|
-| **SSD — /** | **63G / 233G (29%)** |
+| **SSD — /** | **62G / 233G (29%)** |
 | **DATA — /srv/data** | **15G / 407G (4%)** |
 
 ---
